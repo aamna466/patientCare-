@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create GitHub Repository</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8fafc;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .step {
+            background: #f0f9ff;
+            border-left: 4px solid #0ea5e9;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            margin: 10px 5px;
+        }
+        .code {
+            background: #1f2937;
+            color: #f9fafb;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Create Your Own GitHub Repository</h1>
+        
+        <div class="step">
+            <h3>📝 Step 1: Create New Repository</h3>
+            <ol>
+                <li>Go to GitHub.com and sign in</li>
+                <li>Click the <strong>"+"</strong> icon (top right) → <strong>"New repository"</strong></li>
+                <li>Repository name: <code>PatientCare-Enhanced</code></li>
+                <li>Description: <code>Healthcare booking platform for Bahrain with enhanced admin panel</code></li>
+                <li>Make it <strong>Public</strong> (or Private if you prefer)</li>
+                <li><strong>Don't</strong> initialize with README (we have files already)</li>
+                <li>Click <strong>"Create repository"</strong></li>
+            </ol>
+            <a href="https://github.com/new" target="_blank" class="button">Create New Repository</a>
+        </div>
+
+        <div class="step">
+            <h3>📤 Step 2: Upload Your Files</h3>
+            <p>After creating the repository:</p>
+            <ol>
+                <li>Click <strong>"uploading an existing file"</strong></li>
+                <li>Run <code>prepare-for-upload.ps1</code> on your computer</li>
+                <li>Select all files from <code>PatientCare-Upload</code> folder</li>
+                <li>Drag and drop them into GitHub</li>
+                <li>Commit message: <code>Initial commit: PatientCare with enhanced features</code></li>
+                <li>Click <strong>"Commit changes"</strong></li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>🔗 Step 3: Update Your Scripts</h3>
+            <p>After creating your repository, update the URL in your scripts:</p>
+            <div class="code">https://github.com/lulwaalaliarray/PatientCare-Enhanced.git</div>
+        </div>
+    </div>
+</body>
+</html>
